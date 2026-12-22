@@ -47,6 +47,7 @@ Leo é da TI da Ciamed. Explique em português simples, em partes curtas, e revi
 
 ## Qualidade
 - Conferir em 390, 820 e 1440 px, sem rolagem lateral e sem erro no console.
+- `node ferramentas/conferir.mjs` faz essa conferência no site todo (ou só em algumas páginas: `node ferramentas/conferir.mjs contato home`). Precisa do Playwright, que já vem na sessão do Claude na nuvem; não é build e não vai para o WordPress. Menu, pop-up, formulários e foco do teclado continuam sendo testados à parte.
 - WCAG 2.1 AA: contraste 4,5:1 em textos, foco do teclado visível, área de toque de 44 px, nome em botões só com ícone.
 - Verde `#00b3b2` só em enfeites ou sobre fundo escuro; texto e botão sobre fundo claro usam `#007a79`.
 - Toda animação respeita `prefers-reduced-motion`.
@@ -54,5 +55,6 @@ Leo é da TI da Ciamed. Explique em português simples, em partes curtas, e revi
 
 ## Entrega
 - Uma melhoria por vez, com commit e uma linha em `MUDANCAS.md`.
+- Commits sem assinatura do Claude: sem `Co-Authored-By`, sem link da sessão e com o Leo (`oleodias`) como autor.
 - Nunca colocar no repositório senhas, dados pessoais ou envios de formulários.
 - Quando o Leo pedir "gerar o zip de volta": rode `node ferramentas/partes.mjs`, confira links e console, deixe `MUDANCAS.md` completo e compacte o projeto inteiro (sem `.git`).
