@@ -1,0 +1,49 @@
+/* CORES E FONTES DO SITE. Mude aqui e vale para o site inteiro. */
+
+.site {
+	--cor-gelo: #AACFCF;
+	--cor-verde: #00B3B2;
+	--cor-verde-escuro: #0A6B6A;
+	--cor-verde-profundo: #04403F;
+	--cor-preto: #000000;
+	--cor-branco: #FFFFFF;
+	--cor-menta-claro: #EEF8F6;
+	--cor-agua: #8AF0EF;
+	--cor-salvia: #9DB5B1;
+	--cor-linha: #E3EDEB;
+	--cor-fundo-suave: #F1F8F6;
+	--cor-verde-noite: #02302F;
+	--cor-cinza-texto: #6E6E6E;
+	--fonte-titulos-font-family: "Libre Franklin";
+	--fonte-titulos-font-weight: 600;
+	--fonte-titulos-leve-font-family: "Libre Franklin";
+	--fonte-titulos-leve-font-weight: 400;
+	--fonte-texto-font-family: "Inter";
+	--fonte-texto-font-weight: 500;
+	--fonte-forte-font-family: "Inter";
+	--fonte-forte-font-weight: 900;
+	--fonte-rotulo-font-family: "Inter";
+	--fonte-rotulo-font-size: 0.75rem;
+	--fonte-rotulo-font-weight: 500;
+	--fonte-rotulo-text-transform: uppercase;
+	--fonte-rotulo-letter-spacing: 0.12em;
+	--fonte-texto-15-font-family: "Inter";
+	--fonte-texto-15-font-size: 15px;
+	--fonte-texto-15-font-weight: 400;
+	--fonte-texto-15-line-height: 20px;
+	--fonte-titulos-negrito-font-family: "Libre Franklin";
+	--fonte-titulos-negrito-font-weight: 700;
+	--fonte-etiqueta-font-family: "Libre Franklin";
+	--fonte-etiqueta-font-size: 0.78rem;
+	--fonte-etiqueta-font-weight: 600;
+	--fonte-etiqueta-text-transform: uppercase;
+	--fonte-etiqueta-letter-spacing: 0.24em;
+	--fonte-selo-font-family: "Libre Franklin";
+	--fonte-selo-font-size: 0.72em;
+	--fonte-selo-font-weight: 700;
+	--fonte-selo-text-transform: uppercase;
+	--fonte-selo-letter-spacing: 0.12rem;
+	--fonte-chamada-font-size: 2.7rem;
+	--fonte-chamada-font-weight: 700;
+}
+

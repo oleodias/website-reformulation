@@ -1,0 +1,169 @@
+/* Blocos: contato. */
+
+.conteudo .bloco.contato-etiqueta {
+	--divider-border-style: solid;
+	--divider-color: var( --cor-verde );
+	--divider-border-width: 1px;
+}
+
+.conteudo .bloco.contato-etiqueta .etiqueta-linha {
+	width: 180px;
+	margin: 0 auto;
+	margin-left: 0;
+}
+
+.conteudo .bloco.contato-etiqueta .etiqueta {
+	text-align: left;
+	padding-block-start: 0px;
+	padding-block-end: 0px;
+}
+
+.conteudo .bloco.contato-etiqueta .etiqueta-texto {
+	color: var( --cor-verde );
+	font-family: var( --fonte-etiqueta-font-family ), Sans-serif;
+	font-size: var( --fonte-etiqueta-font-size );
+	font-weight: var( --fonte-etiqueta-font-weight );
+	text-transform: var( --fonte-etiqueta-text-transform );
+	line-height: var( --fonte-etiqueta-line-height );
+	letter-spacing: var( --fonte-etiqueta-letter-spacing );
+}
+
+.conteudo .bloco.contato-subtitulo {
+	text-align: start;
+}
+
+.conteudo .bloco.contato-subtitulo .titulo {
+	font-family: "Libre Franklin", Sans-serif;
+	font-size: 28px;
+	font-weight: 700;
+	color: var( --cor-verde-noite );
+}
+
+.conteudo .bloco.contato-lista .lista:not(.lista-em-linha) .lista-item:not(:last-child) {
+	padding-block-end: calc(10px/2);
+}
+
+.conteudo .bloco.contato-lista .lista:not(.lista-em-linha) .lista-item:not(:first-child) {
+	margin-block-start: calc(10px/2);
+}
+
+.conteudo .bloco.contato-lista .lista.lista-em-linha .lista-item {
+	margin-inline: calc(10px/2);
+}
+
+.conteudo .bloco.contato-lista .lista.lista-em-linha {
+	margin-inline: calc(-10px/2);
+}
+
+.conteudo .bloco.contato-lista .lista.lista-em-linha .lista-item:after {
+	inset-inline-end: calc(-10px/2);
+}
+
+.conteudo .bloco.contato-lista .lista-icone i {
+	color: var( --cor-verde-profundo );
+	transition: color 0.3s;
+}
+
+.conteudo .bloco.contato-lista .lista-icone svg {
+	fill: var( --cor-verde-profundo );
+	transition: fill 0.3s;
+}
+
+.conteudo .bloco.contato-lista {
+	--e-icon-list-icon-size: 18px;
+	--icon-vertical-offset: 0px;
+}
+
+.conteudo .bloco.contato-lista .lista-item > .lista-texto,
+.conteudo .bloco.contato-lista .lista-item > a {
+	font-family: "Urbanist", Sans-serif;
+	font-size: 18px;
+	font-weight: 500;
+}
+
+.conteudo .bloco.contato-lista .lista-texto {
+	color: var( --cor-cinza-texto );
+	transition: color 0.3s;
+}
+
+.conteudo .bloco.contato-lista .lista-item:hover .lista-texto {
+	color: var( --cor-verde-escuro );
+}
+
+.conteudo .bloco.contato-redes {
+	--grid-template-columns: repeat(0, auto);
+	text-align: left;
+	--icon-size: 18px;
+	--grid-column-gap: 5px;
+	--grid-row-gap: 0px;
+}
+
+.conteudo .bloco.contato-redes .c-social-icon {
+	background-color: var( --cor-menta-claro );
+	border-style: solid;
+	border-width: 1px 1px 1px 1px;
+	border-color: #9DB5B180;
+}
+
+.conteudo .bloco.contato-redes .c-social-icon i {
+	color: var( --cor-verde-noite );
+}
+
+.conteudo .bloco.contato-redes .c-social-icon svg {
+	fill: var( --cor-verde-noite );
+}
+
+.conteudo .bloco.contato-redes .icone {
+	border-radius: 50% 50% 50% 50%;
+}
+
+.conteudo .bloco.contato-redes .c-social-icon:hover {
+	background-color: var( --cor-linha );
+}
+
+.conteudo .bloco.contato-redes .c-social-icon:hover i {
+	color: var( --cor-verde-profundo );
+}
+
+.conteudo .bloco.contato-redes .c-social-icon:hover svg {
+	fill: var( --cor-verde-profundo );
+}
+
+.conteudo .bloco.contato-unidades-botao .btn {
+	background-color: var( --cor-verde );
+	font-family: "Inter", Sans-serif;
+	font-weight: 500;
+	fill: var( --cor-menta-claro );
+	color: var( --cor-menta-claro );
+	box-shadow: 0px 5px 10px -3px rgba(44.58804347826087, 200.25847353497164, 215.9, 0.5);
+	transition-duration: 0.3s;
+	border-radius: 50px 50px 50px 50px;
+}
+
+.conteudo .bloco.contato-unidades-botao .btn:hover,
+.conteudo .bloco.contato-unidades-botao .btn:focus {
+	background-color: var( --cor-verde-escuro );
+}
+
+@media (max-width:1024px) {
+	.conteudo .bloco.contato-etiqueta .etiqueta-texto {
+		font-size: var( --fonte-etiqueta-font-size );
+		line-height: var( --fonte-etiqueta-line-height );
+		letter-spacing: var( --fonte-etiqueta-letter-spacing );
+	}
+
+}
+
+@media (max-width:767px) {
+	.conteudo .bloco.contato-etiqueta .etiqueta-texto {
+		font-size: var( --fonte-etiqueta-font-size );
+		line-height: var( --fonte-etiqueta-line-height );
+		letter-spacing: var( --fonte-etiqueta-letter-spacing );
+	}
+
+}
+
+.conteudo .bloco.contato-subtitulo span {
+	color: var(--cor-verde);
+}
+

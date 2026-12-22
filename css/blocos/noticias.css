@@ -1,0 +1,107 @@
+/* Blocos: noticias. */
+
+.conteudo .bloco.noticias-lista {
+	--display: flex;
+	--padding-top: 30px;
+	--padding-bottom: 30px;
+	--padding-left: 30px;
+	--padding-right: 30px;
+}
+
+.conteudo .bloco.noticias-grade {
+	--item-display: flex;
+	--read-more-alignment: 1;
+	--grid-row-gap: 35px;
+	--grid-column-gap: 30px;
+}
+
+.conteudo .bloco.noticias-grade .noticias-area .noticia-foto-area {
+	padding-bottom: calc( 0.66 * 100% );
+}
+
+.conteudo .bloco.noticias-grade:after {
+	content: "0.66";
+}
+
+.conteudo .bloco.noticias-grade .noticia-foto-link {
+	width: 100%;
+}
+
+.conteudo .bloco.noticias-grade .noticia-rodape span + span:before {
+	content: "•";
+}
+
+.conteudo .bloco.noticias-grade .noticia-cartao {
+	border-color: var( --cor-linha );
+	border-width: 1px;
+	border-radius: 18px;
+}
+
+.conteudo .bloco.noticias-grade .noticia-corpo {
+	margin-top: 10px;
+}
+
+.conteudo .bloco.noticias-grade .noticia-titulo,
+.conteudo .bloco.noticias-grade .noticia-titulo a {
+	color: var( --cor-verde-noite );
+}
+
+.conteudo .bloco.noticias-grade .noticia-ler {
+	color: var( --cor-verde-escuro );
+}
+
+.conteudo .bloco.noticias-grade a.noticia-ler {
+	font-family: "Libre Franklin", Sans-serif;
+	font-size: 15px;
+	font-weight: 700;
+	text-transform: none;
+}
+
+.conteudo .bloco.noticias-grade .paginacao {
+	text-align: center;
+	margin-top: 30px;
+}
+
+.conteudo .bloco.noticias-grade .paginacao .page-numbers:not(.dots) {
+	color: var( --cor-verde-profundo );
+}
+
+.conteudo .bloco.noticias-grade .paginacao a.page-numbers:hover {
+	color: var( --cor-verde );
+}
+
+.conteudo .bloco.noticias-grade .paginacao .page-numbers.current {
+	color: var( --cor-verde );
+}
+
+body:not(.rtl) .conteudo .bloco.noticias-grade .paginacao .page-numbers:not(:first-child) {
+	margin-left: calc( 30px/2 );
+}
+
+body:not(.rtl) .conteudo .bloco.noticias-grade .paginacao .page-numbers:not(:last-child) {
+	margin-right: calc( 30px/2 );
+}
+
+body.rtl .conteudo .bloco.noticias-grade .paginacao .page-numbers:not(:first-child) {
+	margin-right: calc( 30px/2 );
+}
+
+body.rtl .conteudo .bloco.noticias-grade .paginacao .page-numbers:not(:last-child) {
+	margin-left: calc( 30px/2 );
+}
+
+@media (max-width:767px) {
+	.conteudo .bloco.noticias-grade .noticias-area .noticia-foto-area {
+		padding-bottom: calc( 0.5 * 100% );
+	}
+
+	.conteudo .bloco.noticias-grade:after {
+		content: "0.5";
+	}
+
+	.conteudo .bloco.noticias-grade .noticia-foto-link {
+		width: 100%;
+	}
+
+}
+

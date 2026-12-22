@@ -1,0 +1,130 @@
+/* Blocos: cabecalho. */
+
+.conteudo .bloco.cabecalho {
+	--display: flex;
+	--position: fixed;
+	--flex-direction: row;
+	--container-widget-width: calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );
+	--container-widget-height: 100%;
+	--container-widget-flex-grow: 1;
+	--container-widget-align-self: stretch;
+	--flex-wrap-mobile: wrap;
+	--align-items: center;
+	--gap: 0px 0px;
+	--row-gap: 0px;
+	--column-gap: 0px;
+	top: 0px;
+	--z-index: 99;
+}
+
+body:not(.rtl) .conteudo .bloco.cabecalho {
+	left: 0px;
+}
+
+body.rtl .conteudo .bloco.cabecalho {
+	right: 0px;
+}
+
+.conteudo .bloco.cabecalho-linha {
+	--display: flex;
+	--flex-direction: row;
+	--container-widget-width: calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );
+	--container-widget-height: 100%;
+	--container-widget-flex-grow: 1;
+	--container-widget-align-self: stretch;
+	--flex-wrap-mobile: wrap;
+	--justify-content: space-between;
+	--align-items: center;
+}
+
+.conteudo .bloco.cabecalho-linha.caixa {
+	--flex-grow: 0;
+	--flex-shrink: 0;
+}
+
+.conteudo .bloco.cabecalho-logo img {
+	width: 161px;
+}
+
+.conteudo .bloco.menu-principal .menu-botao {
+	margin-left: auto;
+	background-color: #FFFFFF00;
+}
+
+.conteudo .bloco.menu-principal .menu .menu-link {
+	font-family: "Inter", Sans-serif;
+	font-size: 0.94rem;
+	font-weight: 500;
+}
+
+.conteudo .bloco.menu-principal .menu-computador .menu-link {
+	color: var( --cor-branco );
+	fill: var( --cor-branco );
+}
+
+.conteudo .bloco.menu-principal .menu-computador .menu-link:hover,
+.conteudo .bloco.menu-principal .menu-computador .menu-link.menu-link-atual,
+.conteudo .bloco.menu-principal .menu-computador .menu-link.highlighted,
+.conteudo .bloco.menu-principal .menu-computador .menu-link:focus {
+	color: var( --cor-gelo );
+	fill: var( --cor-gelo );
+}
+
+.conteudo .bloco.menu-principal .menu-computador .menu-link.menu-link-atual {
+	color: var( --cor-verde );
+}
+
+.conteudo .bloco.menu-principal .menu-suspenso {
+	background-color: #FFFFFFF5;
+}
+
+.conteudo .bloco.menu-principal .menu-suspenso .menu-link,
+.conteudo .bloco.menu-principal .menu-suspenso  .menu-sublink {
+	font-family: "Inter", Sans-serif;
+	font-weight: 600;
+}
+
+.conteudo .bloco.menu-principal div.menu-botao {
+	color: var( --cor-verde );
+}
+
+.conteudo .bloco.menu-principal div.menu-botao svg {
+	fill: var( --cor-verde );
+}
+
+.conteudo .bloco.cabecalho-idiomas.bloco {
+	--flex-grow: 0;
+	--flex-shrink: 1;
+}
+
+@media (min-width:768px) {
+	.conteudo .bloco.cabecalho-linha {
+		--width: 100%;
+	}
+
+}
+
+@media (max-width:767px) {
+	.conteudo .bloco.cabecalho {
+		--justify-content: center;
+	}
+
+	.conteudo .bloco.cabecalho-linha {
+		--width: 100%;
+	}
+
+	.conteudo .bloco.cabecalho-logo {
+		text-align: start;
+	}
+
+	.conteudo .bloco.cabecalho-logo img {
+		max-width: 200px;
+	}
+
+	.conteudo .bloco.menu-principal .menu-computador > .menu > li > .menu-suspenso,
+	.conteudo .bloco.menu-principal .menu-area.menu-suspenso {
+		margin-top: 15px !important;
+	}
+
+}
+

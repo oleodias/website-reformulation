@@ -1,0 +1,725 @@
+/* Formulários: Ouvidoria, Denúncias e Carreiras. */
+
+.f-column {
+	display: flex;
+	min-height: 1px;
+	position: relative;
+}
+
+@media (min-width:768px) {
+	.f-column.f-col-100 {
+		width: 100%;
+	}
+
+}
+
+@media (max-width:767px) {
+	.f-column {
+		width: 100%;
+	}
+
+}
+
+.f-form-fields-wrapper {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.f-form-fields-wrapper.f-labels-above .f-field-group>.f-select-wrapper,
+.f-form-fields-wrapper.f-labels-above .f-field-group>input,
+.f-form-fields-wrapper.f-labels-above .f-field-group>textarea {
+	flex-basis: 100%;
+	max-width: 100%;
+}
+
+.f-field-group {
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.f-field-group.f-field-type-submit {
+	align-items: flex-end;
+}
+
+.f-field-group .f-field-textual {
+	background-color: transparent;
+	border: 1px solid #69727d;
+	color: #1f2124;
+	flex-grow: 1;
+	max-width: 100%;
+	vertical-align: middle;
+	width: 100%;
+}
+
+.f-field-group .f-field-textual:focus {
+	box-shadow: inset 0 0 0 1px rgba(0,0,0,.1);
+	outline: 0;
+}
+
+.f-field-group .f-field-textual::-moz-placeholder {
+	color: inherit;
+	font-family: inherit;
+	opacity: .6;
+}
+
+.f-field-group .f-field-textual::placeholder {
+	color: inherit;
+	font-family: inherit;
+	opacity: .6;
+}
+
+.f-field-group .f-select-wrapper {
+	display: flex;
+	position: relative;
+	width: 100%;
+}
+
+.f-field-group .f-select-wrapper select {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	color: inherit;
+	flex-basis: 100%;
+	font-family: inherit;
+	font-size: inherit;
+	font-style: inherit;
+	font-weight: inherit;
+	letter-spacing: inherit;
+	line-height: inherit;
+	padding-inline-end: 20px;
+	text-transform: inherit;
+}
+
+.f-field-group .f-select-wrapper:before {
+	content: "";
+	font-family: inherit;
+	font-size: 15px;
+	inset-block-start: 50%;
+	inset-inline-end: 10px;
+	pointer-events: none;
+	position: absolute;
+	text-shadow: 0 0 3px rgba(0,0,0,.3);
+	transform: translateY(-50%);
+}
+
+.f-field-label {
+	cursor: pointer;
+}
+
+.f-mark-required .f-field-label:after {
+	color: red;
+	content: "*";
+	padding-inline-start: .2em;
+}
+
+.f-field-textual {
+	border-radius: 3px;
+	font-size: 15px;
+	line-height: 1.4;
+	min-height: 40px;
+	padding: 5px 14px;
+}
+
+.f-button-align-start .f-botoes,
+.f-button-align-start .f-field-type-submit {
+	justify-content: flex-start;
+}
+
+.f-button-align-start .f-field-type-submit:not(.f-botoes__wrapper) .f-button {
+	flex-basis: auto;
+}
+
+.f-form .f-button {
+	border: none;
+	padding-block-end: 0;
+	padding-block-start: 0;
+}
+
+.f-form .f-button-content-wrapper,
+.f-form .f-button>span {
+	display: flex;
+	flex-direction: row;
+	gap: 5px;
+	justify-content: center;
+}
+
+.f-form .f-button.f-size-sm {
+	min-height: 40px;
+}
+
+.f-button {
+	background-color: #69727d;
+	border-radius: 3px;
+	color: #fff;
+	display: inline-block;
+	fill: #fff;
+	font-size: 15px;
+	line-height: 1;
+	padding: 12px 24px;
+	text-align: center;
+	transition: all .3s;
+}
+
+.f-button:focus,
+.f-button:hover,
+.f-button:visited {
+	color: #fff;
+}
+
+.f-button-content-wrapper {
+	display: flex;
+	flex-direction: row;
+	gap: 5px;
+	justify-content: center;
+}
+
+.f-button-icon {
+	align-items: center;
+	display: flex;
+}
+
+.f-button-icon svg {
+	height: auto;
+	width: 1em;
+}
+
+.f-button-icon .icone-svg {
+	height: 1em;
+}
+
+.f-button-text {
+	display: inline-block;
+}
+
+.f-button span {
+	text-decoration: inherit;
+}
+
+.f-botoes {
+	flex-wrap: wrap;
+}
+
+.f-botoes {
+	display: flex;
+}
+
+.f-form .f-button .f-button-content-wrapper {
+	align-items: center;
+}
+
+.f-form .f-button .f-button-text {
+	white-space: normal;
+}
+
+.f-form .f-button svg {
+	height: auto;
+}
+
+.f-form .f-button .icone-svg {
+	height: 1em;
+}
+
+.f-form .f-button .f-button-content-wrapper {
+	gap: 5px;
+}
+
+.f-form .f-button .f-button-icon,
+.f-form .f-button .f-button-text {
+	flex-grow: unset;
+	order: unset;
+}
+
+.f-select-wrapper .select-caret-down-wrapper {
+	font-size: 11px;
+	inset-inline-end: 10px;
+	pointer-events: none;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+}
+
+.f-select-wrapper .select-caret-down-wrapper svg {
+	aspect-ratio: unset;
+	display: unset;
+	fill: currentColor;
+	overflow: visible;
+	width: 1em;
+}
+
+.f-select-wrapper.remove-before:before {
+	content: ""!important;
+}
+
+.f-message {
+	font-size: 1em;
+	line-height: 1;
+	margin: 10px 0;
+}
+
+.f-message:before {
+	content: "";
+	display: inline-block;
+	font-family: inherit;
+	font-style: normal;
+	font-weight: 400;
+	margin-inline-end: 5px;
+	vertical-align: middle;
+}
+
+.f-message.f-message-danger {
+	color: #d9534f;
+}
+
+.f-message.f-message-danger:before {
+	content: "";
+}
+
+.f-message.form-message-success {
+	color: #5cb85c;
+}
+
+.conteudo .bloco.formulario-contato .f-button-content-wrapper {
+	flex-direction: row-reverse;
+}
+
+.conteudo .bloco.formulario-contato .f-field-group {
+	padding-right: calc( 10px/2 );
+	padding-left: calc( 10px/2 );
+	margin-bottom: 15px;
+}
+
+.conteudo .bloco.formulario-contato .f-form-fields-wrapper {
+	margin-left: calc( -10px/2 );
+	margin-right: calc( -10px/2 );
+	margin-bottom: -15px;
+}
+
+.conteudo .bloco.formulario-contato .f-field-group.recaptcha_v3-bottomleft,
+.conteudo .bloco.formulario-contato .f-field-group.recaptcha_v3-bottomright {
+	margin-bottom: 0;
+}
+
+body.rtl .conteudo .bloco.formulario-contato .f-labels-inline .f-field-group > label {
+	padding-left: 5px;
+}
+
+body:not(.rtl) .conteudo .bloco.formulario-contato .f-labels-inline .f-field-group > label {
+	padding-right: 5px;
+}
+
+body .conteudo .bloco.formulario-contato .f-labels-above .f-field-group > label {
+	padding-bottom: 5px;
+}
+
+.conteudo .bloco.formulario-contato .f-field-group > label,
+.conteudo .bloco.formulario-contato .f-field-subgroup label {
+	color: var( --cor-cinza-texto );
+}
+
+.conteudo .bloco.formulario-contato .f-field-group > label {
+	font-family: "Inter", Sans-serif;
+	font-size: 13px;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+.conteudo .bloco.formulario-contato .f-field-type-html {
+	padding-bottom: 0px;
+	color: var( --cor-verde-noite );
+}
+
+.conteudo .bloco.formulario-contato .f-field-group .f-field {
+	color: var( --cor-verde-profundo );
+}
+
+.conteudo .bloco.formulario-contato .f-field-group .f-field,
+.conteudo .bloco.formulario-contato .f-field-subgroup label {
+	font-family: var( --fonte-texto-15-font-family ), Sans-serif;
+	font-size: var( --fonte-texto-15-font-size );
+	font-weight: var( --fonte-texto-15-font-weight );
+	line-height: var( --fonte-texto-15-line-height );
+}
+
+.conteudo .bloco.formulario-contato .f-field-group .f-field:not(.f-select-wrapper) {
+	background-color: #ffffff;
+	border-color: var( --cor-salvia );
+	border-radius: 8px 8px 8px 8px;
+}
+
+.conteudo .bloco.formulario-contato .f-field-group .f-select-wrapper select {
+	background-color: #ffffff;
+	border-color: var( --cor-salvia );
+	border-radius: 8px 8px 8px 8px;
+}
+
+.conteudo .bloco.formulario-contato .f-field-group .f-select-wrapper::before {
+	color: var( --cor-salvia );
+}
+
+.conteudo .bloco.formulario-contato .f-button {
+	font-family: var( --fonte-texto-font-family ), Sans-serif;
+	font-weight: var( --fonte-texto-font-weight );
+	border-radius: 30px 30px 30px 30px;
+}
+
+.conteudo .bloco.formulario-contato .f-botoes__wrapper__button-next {
+	background-color: var( --cor-verde );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-contato .f-button[type="submit"] {
+	background-color: var( --cor-verde );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-contato .f-button[type="submit"] svg * {
+	fill: #ffffff;
+}
+
+.conteudo .bloco.formulario-contato .f-botoes__wrapper__button-previous {
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-contato .f-botoes__wrapper__button-next:hover {
+	background-color: var( --cor-verde-escuro );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-contato .f-button[type="submit"]:hover {
+	background-color: var( --cor-verde-escuro );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-contato .f-button[type="submit"]:hover svg * {
+	fill: #ffffff;
+}
+
+.conteudo .bloco.formulario-contato .f-botoes__wrapper__button-previous:hover {
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-contato {
+	--e-form-steps-indicators-spacing: 20px;
+	--e-form-steps-indicator-padding: 30px;
+	--e-form-steps-indicator-inactive-secondary-color: #ffffff;
+	--e-form-steps-indicator-active-secondary-color: #ffffff;
+	--e-form-steps-indicator-completed-secondary-color: #ffffff;
+	--e-form-steps-divider-width: 1px;
+	--e-form-steps-divider-gap: 10px;
+}
+
+@media (max-width:1024px) {
+	.conteudo .bloco.formulario-contato .f-field-group .f-field,
+	.conteudo .bloco.formulario-contato .f-field-subgroup label {
+		font-size: var( --fonte-texto-15-font-size );
+		line-height: var( --fonte-texto-15-line-height );
+	}
+
+}
+
+@media (max-width:767px) {
+	.conteudo .bloco.formulario-contato .f-field-group .f-field,
+	.conteudo .bloco.formulario-contato .f-field-subgroup label {
+		font-size: var( --fonte-texto-15-font-size );
+		line-height: var( --fonte-texto-15-line-height );
+	}
+
+}
+
+.conteudo .bloco.formulario-denuncias .f-button-content-wrapper {
+	flex-direction: row-reverse;
+}
+
+.conteudo .bloco.formulario-denuncias .f-field-group {
+	padding-right: calc( 10px/2 );
+	padding-left: calc( 10px/2 );
+	margin-bottom: 15px;
+}
+
+.conteudo .bloco.formulario-denuncias .f-form-fields-wrapper {
+	margin-left: calc( -10px/2 );
+	margin-right: calc( -10px/2 );
+	margin-bottom: -15px;
+}
+
+.conteudo .bloco.formulario-denuncias .f-field-group.recaptcha_v3-bottomleft,
+.conteudo .bloco.formulario-denuncias .f-field-group.recaptcha_v3-bottomright {
+	margin-bottom: 0;
+}
+
+body.rtl .conteudo .bloco.formulario-denuncias .f-labels-inline .f-field-group > label {
+	padding-left: 5px;
+}
+
+body:not(.rtl) .conteudo .bloco.formulario-denuncias .f-labels-inline .f-field-group > label {
+	padding-right: 5px;
+}
+
+body .conteudo .bloco.formulario-denuncias .f-labels-above .f-field-group > label {
+	padding-bottom: 5px;
+}
+
+.conteudo .bloco.formulario-denuncias .f-field-group > label,
+.conteudo .bloco.formulario-denuncias .f-field-subgroup label {
+	color: var( --cor-cinza-texto );
+}
+
+.conteudo .bloco.formulario-denuncias .f-field-group > label {
+	font-family: "Inter", Sans-serif;
+	font-size: 13px;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+.conteudo .bloco.formulario-denuncias .f-field-type-html {
+	padding-bottom: 0px;
+	color: var( --cor-verde-noite );
+}
+
+.conteudo .bloco.formulario-denuncias .f-field-group .f-field {
+	color: var( --cor-verde-profundo );
+}
+
+.conteudo .bloco.formulario-denuncias .f-field-group .f-field,
+.conteudo .bloco.formulario-denuncias .f-field-subgroup label {
+	font-family: var( --fonte-texto-15-font-family ), Sans-serif;
+	font-size: var( --fonte-texto-15-font-size );
+	font-weight: var( --fonte-texto-15-font-weight );
+	line-height: var( --fonte-texto-15-line-height );
+}
+
+.conteudo .bloco.formulario-denuncias .f-field-group .f-field:not(.f-select-wrapper) {
+	background-color: #ffffff;
+	border-color: var( --cor-salvia );
+	border-radius: 8px 8px 8px 8px;
+}
+
+.conteudo .bloco.formulario-denuncias .f-field-group .f-select-wrapper select {
+	background-color: #ffffff;
+	border-color: var( --cor-salvia );
+	border-radius: 8px 8px 8px 8px;
+}
+
+.conteudo .bloco.formulario-denuncias .f-field-group .f-select-wrapper::before {
+	color: var( --cor-salvia );
+}
+
+.conteudo .bloco.formulario-denuncias .f-button {
+	font-family: var( --fonte-texto-font-family ), Sans-serif;
+	font-weight: var( --fonte-texto-font-weight );
+	border-radius: 30px 30px 30px 30px;
+}
+
+.conteudo .bloco.formulario-denuncias .f-botoes__wrapper__button-next {
+	background-color: var( --cor-verde );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-denuncias .f-button[type="submit"] {
+	background-color: var( --cor-verde );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-denuncias .f-button[type="submit"] svg * {
+	fill: #ffffff;
+}
+
+.conteudo .bloco.formulario-denuncias .f-botoes__wrapper__button-previous {
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-denuncias .f-botoes__wrapper__button-next:hover {
+	background-color: var( --cor-verde-escuro );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-denuncias .f-button[type="submit"]:hover {
+	background-color: var( --cor-verde-escuro );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-denuncias .f-button[type="submit"]:hover svg * {
+	fill: #ffffff;
+}
+
+.conteudo .bloco.formulario-denuncias .f-botoes__wrapper__button-previous:hover {
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-denuncias {
+	--e-form-steps-indicators-spacing: 20px;
+	--e-form-steps-indicator-padding: 30px;
+	--e-form-steps-indicator-inactive-secondary-color: #ffffff;
+	--e-form-steps-indicator-active-secondary-color: #ffffff;
+	--e-form-steps-indicator-completed-secondary-color: #ffffff;
+	--e-form-steps-divider-width: 1px;
+	--e-form-steps-divider-gap: 10px;
+}
+
+@media (max-width:1024px) {
+	.conteudo .bloco.formulario-denuncias .f-field-group .f-field,
+	.conteudo .bloco.formulario-denuncias .f-field-subgroup label {
+		font-size: var( --fonte-texto-15-font-size );
+		line-height: var( --fonte-texto-15-line-height );
+	}
+
+}
+
+@media (max-width:767px) {
+	.conteudo .bloco.formulario-denuncias .f-field-group .f-field,
+	.conteudo .bloco.formulario-denuncias .f-field-subgroup label {
+		font-size: var( --fonte-texto-15-font-size );
+		line-height: var( --fonte-texto-15-line-height );
+	}
+
+}
+
+.conteudo .bloco.formulario-carreiras .f-button-content-wrapper {
+	flex-direction: row-reverse;
+}
+
+.conteudo .bloco.formulario-carreiras .f-field-group {
+	padding-right: calc( 10px/2 );
+	padding-left: calc( 10px/2 );
+	margin-bottom: 15px;
+}
+
+.conteudo .bloco.formulario-carreiras .f-form-fields-wrapper {
+	margin-left: calc( -10px/2 );
+	margin-right: calc( -10px/2 );
+	margin-bottom: -15px;
+}
+
+.conteudo .bloco.formulario-carreiras .f-field-group.recaptcha_v3-bottomleft,
+.conteudo .bloco.formulario-carreiras .f-field-group.recaptcha_v3-bottomright {
+	margin-bottom: 0;
+}
+
+body.rtl .conteudo .bloco.formulario-carreiras .f-labels-inline .f-field-group > label {
+	padding-left: 5px;
+}
+
+body:not(.rtl) .conteudo .bloco.formulario-carreiras .f-labels-inline .f-field-group > label {
+	padding-right: 5px;
+}
+
+body .conteudo .bloco.formulario-carreiras .f-labels-above .f-field-group > label {
+	padding-bottom: 5px;
+}
+
+.conteudo .bloco.formulario-carreiras .f-field-group > label,
+.conteudo .bloco.formulario-carreiras .f-field-subgroup label {
+	color: var( --cor-cinza-texto );
+}
+
+.conteudo .bloco.formulario-carreiras .f-field-group > label {
+	font-family: "Inter", Sans-serif;
+	font-size: 13px;
+	font-weight: 400;
+	line-height: 20px;
+}
+
+.conteudo .bloco.formulario-carreiras .f-field-type-html {
+	padding-bottom: 0px;
+	color: var( --cor-verde-noite );
+}
+
+.conteudo .bloco.formulario-carreiras .f-field-group .f-field {
+	color: var( --cor-verde-profundo );
+}
+
+.conteudo .bloco.formulario-carreiras .f-field-group .f-field,
+.conteudo .bloco.formulario-carreiras .f-field-subgroup label {
+	font-family: var( --fonte-texto-15-font-family ), Sans-serif;
+	font-size: var( --fonte-texto-15-font-size );
+	font-weight: var( --fonte-texto-15-font-weight );
+	line-height: var( --fonte-texto-15-line-height );
+}
+
+.conteudo .bloco.formulario-carreiras .f-field-group .f-field:not(.f-select-wrapper) {
+	background-color: #ffffff;
+	border-color: var( --cor-salvia );
+	border-radius: 8px 8px 8px 8px;
+}
+
+.conteudo .bloco.formulario-carreiras .f-field-group .f-select-wrapper select {
+	background-color: #ffffff;
+	border-color: var( --cor-salvia );
+	border-radius: 8px 8px 8px 8px;
+}
+
+.conteudo .bloco.formulario-carreiras .f-field-group .f-select-wrapper::before {
+	color: var( --cor-salvia );
+}
+
+.conteudo .bloco.formulario-carreiras .f-button {
+	font-family: var( --fonte-texto-font-family ), Sans-serif;
+	font-weight: var( --fonte-texto-font-weight );
+	border-radius: 30px 30px 30px 30px;
+}
+
+.conteudo .bloco.formulario-carreiras .f-botoes__wrapper__button-next {
+	background-color: var( --cor-verde );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-carreiras .f-button[type="submit"] {
+	background-color: var( --cor-verde );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-carreiras .f-button[type="submit"] svg * {
+	fill: #ffffff;
+}
+
+.conteudo .bloco.formulario-carreiras .f-botoes__wrapper__button-previous {
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-carreiras .f-botoes__wrapper__button-next:hover {
+	background-color: var( --cor-verde-escuro );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-carreiras .f-button[type="submit"]:hover {
+	background-color: var( --cor-verde-escuro );
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-carreiras .f-button[type="submit"]:hover svg * {
+	fill: #ffffff;
+}
+
+.conteudo .bloco.formulario-carreiras .f-botoes__wrapper__button-previous:hover {
+	color: #ffffff;
+}
+
+.conteudo .bloco.formulario-carreiras {
+	--e-form-steps-indicators-spacing: 20px;
+	--e-form-steps-indicator-padding: 30px;
+	--e-form-steps-indicator-inactive-secondary-color: #ffffff;
+	--e-form-steps-indicator-active-secondary-color: #ffffff;
+	--e-form-steps-indicator-completed-secondary-color: #ffffff;
+	--e-form-steps-divider-width: 1px;
+	--e-form-steps-divider-gap: 10px;
+}
+
+@media (max-width:1024px) {
+	.conteudo .bloco.formulario-carreiras .f-field-group .f-field,
+	.conteudo .bloco.formulario-carreiras .f-field-subgroup label {
+		font-size: var( --fonte-texto-15-font-size );
+		line-height: var( --fonte-texto-15-line-height );
+	}
+
+}
+
+@media (max-width:767px) {
+	.conteudo .bloco.formulario-carreiras .f-field-group .f-field,
+	.conteudo .bloco.formulario-carreiras .f-field-subgroup label {
+		font-size: var( --fonte-texto-15-font-size );
+		line-height: var( --fonte-texto-15-line-height );
+	}
+
+}
+
+

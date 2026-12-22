@@ -1,0 +1,355 @@
+/* Blocos: empresa. */
+
+.conteudo .bloco.empresa-etiqueta {
+	--divider-border-style: solid;
+	--divider-color: var( --cor-verde );
+	--divider-border-width: 1px;
+}
+
+.conteudo .bloco.empresa-etiqueta .etiqueta-linha {
+	width: 130px;
+	margin: 0 auto;
+	margin-left: 0;
+}
+
+.conteudo .bloco.empresa-etiqueta .etiqueta {
+	text-align: left;
+	padding-block-start: 0px;
+	padding-block-end: 0px;
+}
+
+.conteudo .bloco.empresa-etiqueta .etiqueta-texto {
+	color: var( --cor-verde );
+	font-family: var( --fonte-etiqueta-font-family ), Sans-serif;
+	font-size: var( --fonte-etiqueta-font-size );
+	font-weight: var( --fonte-etiqueta-font-weight );
+	text-transform: var( --fonte-etiqueta-text-transform );
+	line-height: var( --fonte-etiqueta-line-height );
+	letter-spacing: var( --fonte-etiqueta-letter-spacing );
+}
+
+.conteudo .bloco.empresa-coluna-texto {
+	--display: flex;
+	--flex-direction: column;
+	--container-widget-width: 100%;
+	--container-widget-height: initial;
+	--container-widget-flex-grow: 0;
+	--container-widget-align-self: initial;
+	--flex-wrap-mobile: wrap;
+}
+
+.conteudo .bloco.empresa-coluna-selo {
+	--display: flex;
+	--flex-direction: column;
+	--container-widget-width: 100%;
+	--container-widget-height: initial;
+	--container-widget-flex-grow: 0;
+	--container-widget-align-self: initial;
+	--flex-wrap-mobile: wrap;
+}
+
+.conteudo .bloco.empresa-selo:hover {
+	--e-transform-rotateZ: -5deg;
+}
+
+.conteudo .bloco.empresa-certificado-botao .btn {
+	background-color: var( --cor-verde );
+	font-family: var( --fonte-texto-15-font-family ), Sans-serif;
+	font-size: var( --fonte-texto-15-font-size );
+	font-weight: var( --fonte-texto-15-font-weight );
+	line-height: var( --fonte-texto-15-line-height );
+	transition-duration: 0.2s;
+	border-radius: 30px 30px 30px 30px;
+}
+
+.conteudo .bloco.principios-etiqueta {
+	--divider-border-style: solid;
+	--divider-color: var( --cor-verde );
+	--divider-border-width: 1px;
+}
+
+.conteudo .bloco.principios-etiqueta .etiqueta-linha {
+	width: 240px;
+	margin: 0 auto;
+	margin-left: 0;
+}
+
+.conteudo .bloco.principios-etiqueta .etiqueta {
+	text-align: left;
+	padding-block-start: 0px;
+	padding-block-end: 0px;
+}
+
+.conteudo .bloco.principios-etiqueta .etiqueta-texto {
+	color: var( --cor-verde );
+	font-family: var( --fonte-etiqueta-font-family ), Sans-serif;
+	font-size: var( --fonte-etiqueta-font-size );
+	font-weight: var( --fonte-etiqueta-font-weight );
+	text-transform: var( --fonte-etiqueta-text-transform );
+	line-height: var( --fonte-etiqueta-line-height );
+	letter-spacing: var( --fonte-etiqueta-letter-spacing );
+}
+
+.conteudo .bloco.valores-caixa {
+	--display: flex;
+	--justify-content: center;
+	--overflow: hidden;
+	--border-radius: 20px 20px 20px 20px;
+	--padding-top: 30px;
+	--padding-bottom: 30px;
+	--padding-left: 30px;
+	--padding-right: 30px;
+}
+
+.conteudo .bloco.valores-caixa:not(.c-motion-effects-element-type-background),
+.conteudo .bloco.valores-caixa > .c-motion-effects-container > .c-motion-effects-layer {
+	background-color: var( --cor-branco );
+}
+
+.conteudo .bloco.valores-coluna {
+	--display: flex;
+	--flex-direction: row;
+	--container-widget-width: calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );
+	--container-widget-height: 100%;
+	--container-widget-flex-grow: 1;
+	--container-widget-align-self: stretch;
+	--flex-wrap-mobile: wrap;
+	--align-items: stretch;
+}
+
+.conteudo .bloco.gafo-etiqueta {
+	--divider-border-style: solid;
+	--divider-color: var( --cor-agua );
+	--divider-border-width: 1px;
+}
+
+.conteudo .bloco.gafo-etiqueta .etiqueta-linha {
+	width: 180px;
+	margin: 0 auto;
+	margin-center: 0;
+}
+
+.conteudo .bloco.gafo-etiqueta .etiqueta {
+	text-align: center;
+	padding-block-start: 0px;
+	padding-block-end: 0px;
+}
+
+.conteudo .bloco.gafo-etiqueta .etiqueta-texto {
+	color: var( --cor-verde );
+	font-family: var( --fonte-etiqueta-font-family ), Sans-serif;
+	font-size: var( --fonte-etiqueta-font-size );
+	font-weight: var( --fonte-etiqueta-font-weight );
+	text-transform: var( --fonte-etiqueta-text-transform );
+	line-height: var( --fonte-etiqueta-line-height );
+	letter-spacing: var( --fonte-etiqueta-letter-spacing );
+}
+
+.conteudo .bloco.gafo-coluna {
+	--display: flex;
+	--flex-direction: row;
+	--container-widget-width: initial;
+	--container-widget-height: 100%;
+	--container-widget-flex-grow: 1;
+	--container-widget-align-self: stretch;
+	--flex-wrap-mobile: wrap;
+	--justify-content: space-around;
+}
+
+.conteudo .bloco.gafo-texto {
+	font-family: "Inter", Sans-serif;
+	font-weight: 400;
+	color: var( --cor-menta-claro );
+}
+
+.conteudo .bloco.gafo-texto a {
+	color: var( --cor-agua );
+}
+
+.conteudo .bloco.socioambiental {
+	--display: flex;
+	--flex-direction: row;
+	--container-widget-width: initial;
+	--container-widget-height: 100%;
+	--container-widget-flex-grow: 1;
+	--container-widget-align-self: stretch;
+	--flex-wrap-mobile: wrap;
+	--gap: 30px 0px;
+	--row-gap: 30px;
+	--column-gap: 0px;
+	--flex-wrap: wrap;
+	--padding-top: 90px;
+	--padding-bottom: 90px;
+	--padding-left: 90px;
+	--padding-right: 90px;
+}
+
+.conteudo .bloco.socioambiental:not(.c-motion-effects-element-type-background),
+.conteudo .bloco.socioambiental > .c-motion-effects-container > .c-motion-effects-layer {
+	background-color: var( --cor-verde-profundo );
+}
+
+.conteudo .bloco.socioambiental-titulo {
+	text-align: start;
+}
+
+.conteudo .bloco.socioambiental-titulo .titulo {
+	font-family: "Libre Franklin", Sans-serif;
+	font-size: 48px;
+	font-weight: 700;
+	color: var( --cor-branco );
+}
+
+.conteudo .bloco.socioambiental-coluna {
+	--display: flex;
+	--justify-content: space-around;
+}
+
+.conteudo .bloco.socioambiental-imagem {
+	text-align: start;
+}
+
+.conteudo .bloco.socioambiental-texto {
+	columns: 2;
+	font-family: "Inter", Sans-serif;
+	font-weight: 400;
+	color: var( --cor-menta-claro );
+}
+
+.conteudo .bloco.socioambiental-texto a {
+	color: var( --cor-agua );
+}
+
+.conteudo .bloco.unidades-painel {
+	--display: flex;
+	--flex-direction: row;
+	--container-widget-width: calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );
+	--container-widget-height: 100%;
+	--container-widget-flex-grow: 1;
+	--container-widget-align-self: stretch;
+	--flex-wrap-mobile: wrap;
+	--justify-content: space-between;
+	--align-items: stretch;
+	border-style: solid;
+	--border-style: solid;
+	border-width: 1px 1px 1px 1px;
+	--border-top-width: 1px;
+	--border-right-width: 1px;
+	--border-bottom-width: 1px;
+	--border-left-width: 1px;
+	border-color: var( --cor-linha );
+	--border-color: var( --cor-linha );
+	--border-radius: 28px 28px 28px 28px;
+	box-shadow: 0px 10px 10px -6px rgba(0, 0, 0, 0.15);
+	--padding-top: 54px;
+	--padding-bottom: 54px;
+	--padding-left: 54px;
+	--padding-right: 54px;
+}
+
+.conteudo .bloco.unidades-painel:not(.c-motion-effects-element-type-background),
+.conteudo .bloco.unidades-painel > .c-motion-effects-container > .c-motion-effects-layer {
+	background-color: var( --cor-branco );
+}
+
+@media (min-width:768px) {
+	.conteudo .bloco.empresa-coluna-texto {
+		--width: 66%;
+	}
+
+	.conteudo .bloco.empresa-coluna-selo {
+		--width: 33%;
+	}
+
+	.conteudo .bloco.valores-coluna {
+		--width: 50%;
+	}
+
+	.conteudo .bloco.gafo-coluna {
+		--width: 100%;
+	}
+
+	.conteudo .bloco.socioambiental-coluna {
+		--width: 100%;
+	}
+
+}
+
+@media (max-width:1024px) {
+	.conteudo .bloco.empresa-etiqueta .etiqueta-texto {
+		font-size: var( --fonte-etiqueta-font-size );
+		line-height: var( --fonte-etiqueta-line-height );
+		letter-spacing: var( --fonte-etiqueta-letter-spacing );
+	}
+
+	.conteudo .bloco.empresa-certificado-botao .btn {
+		font-size: var( --fonte-texto-15-font-size );
+		line-height: var( --fonte-texto-15-line-height );
+	}
+
+	.conteudo .bloco.principios-etiqueta .etiqueta-texto {
+		font-size: var( --fonte-etiqueta-font-size );
+		line-height: var( --fonte-etiqueta-line-height );
+		letter-spacing: var( --fonte-etiqueta-letter-spacing );
+	}
+
+	.conteudo .bloco.gafo-etiqueta .etiqueta-texto {
+		font-size: var( --fonte-etiqueta-font-size );
+		line-height: var( --fonte-etiqueta-line-height );
+		letter-spacing: var( --fonte-etiqueta-letter-spacing );
+	}
+
+}
+
+@media (max-width:767px) {
+	.conteudo .bloco.empresa-etiqueta .etiqueta-texto {
+		font-size: var( --fonte-etiqueta-font-size );
+		line-height: var( --fonte-etiqueta-line-height );
+		letter-spacing: var( --fonte-etiqueta-letter-spacing );
+	}
+
+	.conteudo .bloco.empresa-certificado-botao .btn {
+		font-size: var( --fonte-texto-15-font-size );
+		line-height: var( --fonte-texto-15-line-height );
+	}
+
+	.conteudo .bloco.principios-etiqueta .etiqueta-texto {
+		font-size: var( --fonte-etiqueta-font-size );
+		line-height: var( --fonte-etiqueta-line-height );
+		letter-spacing: var( --fonte-etiqueta-letter-spacing );
+	}
+
+	.conteudo .bloco.gafo-etiqueta .etiqueta-texto {
+		font-size: var( --fonte-etiqueta-font-size );
+		line-height: var( --fonte-etiqueta-line-height );
+		letter-spacing: var( --fonte-etiqueta-letter-spacing );
+	}
+
+	.conteudo .bloco.socioambiental {
+		--padding-top: 30px;
+		--padding-bottom: 30px;
+		--padding-left: 30px;
+		--padding-right: 30px;
+	}
+
+	.conteudo .bloco.socioambiental-titulo .titulo {
+		font-size: 38px;
+	}
+
+	.conteudo .bloco.socioambiental-texto {
+		columns: 1;
+	}
+
+	.conteudo .bloco.unidades-painel {
+		--padding-top: 24px;
+		--padding-bottom: 24px;
+		--padding-left: 24px;
+		--padding-right: 24px;
+	}
+
+}
+
+.conteudo .bloco.socioambiental-titulo span {
+	color: var(--cor-verde);
+}
+

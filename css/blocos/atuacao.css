@@ -1,0 +1,37 @@
+/* Blocos: atuacao. */
+
+.conteudo .bloco.atuacao-coluna-1 {
+	--display: flex;
+	--flex-direction: column;
+	--container-widget-width: calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );
+	--container-widget-height: initial;
+	--container-widget-flex-grow: 0;
+	--container-widget-align-self: initial;
+	--flex-wrap-mobile: wrap;
+	--justify-content: space-evenly;
+	--align-items: stretch;
+}
+
+.conteudo .bloco.atuacao-coluna-2 {
+	--display: flex;
+	--flex-direction: row;
+	--container-widget-width: calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );
+	--container-widget-height: 100%;
+	--container-widget-flex-grow: 1;
+	--container-widget-align-self: stretch;
+	--flex-wrap-mobile: wrap;
+	--justify-content: space-evenly;
+	--align-items: stretch;
+}
+
+@media (min-width:768px) {
+	.conteudo .bloco.atuacao-coluna-1 {
+		--width: 50%;
+	}
+
+	.conteudo .bloco.atuacao-coluna-2 {
+		--width: 50%;
+	}
+
+}
+
