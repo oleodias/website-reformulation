@@ -13,7 +13,7 @@ Leo é da TI da Ciamed. Explique em português simples, em partes curtas, e revi
 | Quero mudar | Arquivo |
 |---|---|
 | Home | `index.html` |
-| Outra página | `<página>/index.html` (atuacao, empresa, produtos, inovacao, parceiros, compliance, contato, denuncias, carreiras) |
+| Outra página | `<página>/index.html` (atuacao, empresa, produtos, inovacao, parceiros, compliance, contato, denuncias, carreiras, linha-do-tempo) |
 | Notícias | `noticias/index.html` (lista), `noticias/2/`... (outras páginas da lista), `noticias/<nome>/index.html` (cada notícia) |
 | **Cabeçalho, menu e rodapé** | `partes/cabecalho.html` e `partes/rodape.html`; depois rode `node ferramentas/partes.mjs`, que copia para todas as páginas |
 | Cores e fontes do site todo | `css/02-variaveis.css` e o começo de `css/03-tema.css` |
@@ -24,6 +24,7 @@ Leo é da TI da Ciamed. Explique em português simples, em partes curtas, e revi
 | Carrossel "Descubra" | `js/descubra.js`, `js/carrossel-celular.js`, `css/07-descubra.css` |
 | Destaque de notícias da home | `js/destaques.js` |
 | Mapa e lista de unidades | HTML em `index.html` e `empresa/index.html`; ligação entre os dois em `js/mapa.js` |
+| Linha do tempo (marcos da empresa) | `linha-do-tempo/index.html` (um `<li class="marco">` por marco), `css/blocos/linha-do-tempo.css`, `js/linha-do-tempo.js`; textos EN e ES em `js/traducoes.js` |
 | Animação ao rolar | `js/animacoes.js` |
 | Formulários e pop-up da Ouvidoria | `js/formularios.js`, `js/ouvidoria.js`, `css/08-formularios.css` |
 | Idiomas | `js/idiomas.js` (bandeiras) e `js/traducoes.js` (textos revisados) |

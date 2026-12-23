@@ -1,0 +1,166 @@
+/* Linha do tempo. O preenchimento da linha e o destaque dos marcos vêm de js/linha-do-tempo.js. */
+.linha-tempo {
+	--marco-numero: 48px;
+	--marco-espaco: 56px;
+	padding: 70px 20px 90px;
+	background: var( --cor-menta-claro );
+	font-family: "Inter", sans-serif;
+	color: var( --cor-verde-noite );
+	overflow-x: clip;
+}
+
+.linha-tempo-dentro {
+	position: relative;
+	max-width: 1180px;
+	margin: 0 auto;
+}
+
+/* Sem JavaScript ou com "reduzir movimento", a linha já aparece cheia. */
+.linha-tempo-trilho {
+	position: absolute;
+	top: 24px;
+	bottom: 24px;
+	left: calc( var( --marco-numero ) / 2 - 2px );
+	width: 4px;
+	border-radius: 2px;
+	background: var( --cor-gelo );
+	overflow: hidden;
+}
+
+.linha-tempo-trilho span {
+	display: block;
+	height: 100%;
+	background: #007a79;
+	transform: scaleY( var( --avanco, 1 ) );
+	transform-origin: top;
+}
+
+.linha-tempo-lista {
+	display: grid;
+	gap: 36px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.marco {
+	position: relative;
+	display: grid;
+	grid-template-columns: var( --marco-numero ) 1fr;
+	gap: var( --marco-espaco );
+	align-items: start;
+	scroll-margin-top: 130px;
+}
+
+.marco-numero {
+	display: grid;
+	place-items: center;
+	width: var( --marco-numero );
+	height: var( --marco-numero );
+	border: 2px solid #007a79;
+	border-radius: 12px;
+	background: #007a79;
+	color: var( --cor-branco );
+	font-size: 15px;
+	font-weight: 600;
+	transition: background-color .3s, color .3s;
+}
+
+.marco-numero:hover,
+.marco-numero:active {
+	background: var( --cor-verde-noite );
+	color: var( --cor-branco );
+}
+
+.marco-cartao {
+	padding: 32px 36px;
+	border: 1px solid var( --cor-linha );
+	border-radius: 20px;
+	background: var( --cor-branco );
+	box-shadow: 0 18px 36px -24px rgba( 2, 48, 47, .45 );
+	transition: transform .5s ease, box-shadow .5s ease, background-color .5s ease;
+}
+
+.marco-ano {
+	margin: 0 0 8px;
+	font-family: "Libre Franklin", sans-serif;
+	font-size: 44px;
+	font-weight: 700;
+	line-height: 1.1;
+	color: #007a79;
+}
+
+.marco-texto {
+	margin: 0;
+	font-size: 18px;
+	line-height: 1.55;
+}
+
+.marco-link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	margin-top: 8px;
+	color: #007a79;
+	font-weight: 600;
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+.marco-link:hover,
+.marco-link:active {
+	color: var( --cor-verde-noite );
+}
+
+/* Marcos que a rolagem ainda não alcançou. */
+.linha-tempo.anima .marco:not( .alcancado ) .marco-numero:not( :hover ) {
+	background: var( --cor-branco );
+	color: #007a79;
+}
+
+.linha-tempo.anima .marco:not( .alcancado ) .marco-cartao {
+	background: transparent;
+	box-shadow: none;
+	transform: translateX( 24px );
+}
+
+@media (min-width:768px) and (max-width:1024px) {
+	.linha-tempo {
+		padding-inline: 40px;
+	}
+}
+
+@media (max-width:767px) {
+	.linha-tempo {
+		--marco-numero: 44px;
+		--marco-espaco: 16px;
+		padding: 44px 20px 60px;
+	}
+
+	.linha-tempo-lista {
+		gap: 24px;
+	}
+
+	.marco-cartao {
+		padding: 22px 20px;
+	}
+
+	.marco-ano {
+		font-size: 34px;
+	}
+
+	.marco-texto {
+		font-size: 16px;
+	}
+
+	.linha-tempo.anima .marco:not( .alcancado ) .marco-cartao {
+		transform: translateX( 10px );
+	}
+}
+
+@media (prefers-reduced-motion:reduce) {
+	.marco-numero,
+	.marco-cartao {
+		transition: none;
+	}
+}
