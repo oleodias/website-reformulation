@@ -8,3 +8,4 @@ Quem for recolocar o site no WordPress vai se guiar por esta lista. Registre tud
 | 22/12/2026 | Nenhuma (só organização) | Ferramenta que confere o site em 390, 820 e 1440 px | `ferramentas/conferir.mjs`, `CLAUDE.md` | Não |
 | 23/12/2026 | Home, Atuação, Produtos e notícias | Fim da rolagem lateral no celular e no tablet (faixa de certificações e links compridos nas notícias) | `css/blocos/comuns.css`, `css/blocos/noticia.css` | Não |
 | 23/12/2026 | Contato, Denúncias e Carreiras | Ao enviar com um campo faltando, o campo e o aviso não ficam mais escondidos atrás do menu | `css/08-formularios.css` | Não (campos e textos iguais) |
+| 23/12/2026 | Notícias | Links dentro do texto passam de rosa para o verde da Ciamed (verde-escuro ao passar o mouse) | `css/blocos/noticia.css` | Não |

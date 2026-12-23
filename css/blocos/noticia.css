@@ -48,6 +48,15 @@
 	overflow-wrap: anywhere; /* links compridos quebram em mais de uma linha */
 }
 
+.conteudo .bloco.noticia-texto a {
+	color: #007a79;
+}
+
+.conteudo .bloco.noticia-texto a:hover,
+.conteudo .bloco.noticia-texto a:active {
+	color: var( --cor-verde-noite );
+}
+
 .conteudo .bloco.noticia-subtitulo .titulo {
 	color: var( --cor-verde-noite );
 }
