@@ -2,7 +2,7 @@
 .linha-tempo {
 	--marco-numero: 48px;
 	--marco-espaco: 56px;
-	padding: 70px 20px 90px;
+	padding: 70px 90px 90px; /* laterais iguais às do título */
 	background: var( --cor-menta-claro );
 	font-family: "Inter", sans-serif;
 	color: var( --cor-verde-noite );
@@ -122,12 +122,6 @@
 	background: transparent;
 	box-shadow: none;
 	transform: translateX( 24px );
-}
-
-@media (min-width:768px) and (max-width:1024px) {
-	.linha-tempo {
-		padding-inline: 40px;
-	}
 }
 
 @media (max-width:767px) {
