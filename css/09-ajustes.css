@@ -626,8 +626,8 @@
 	.menu-principal nav.menu-suspenso ul.sub-menu a.menu-sublink {
 		font-size: 15px!important;
 		font-weight: 500;
-		padding-top: 11px!important;
-		padding-bottom: 11px!important;
+		padding-top: 12px!important;
+		padding-bottom: 12px!important;
 		padding-left: 36px!important;
 		color: #33373d;
 	}
@@ -886,6 +886,14 @@ button,
 	padding-right: 15px!important;
 }
 
+@media (max-width:1120px) {
+	.menu-principal nav.menu-computador ul.menu>li:not(.botao)>a {
+		padding-left: 11px!important;
+		padding-right: 11px!important;
+	}
+
+}
+
 .menu-principal nav.menu-computador ul.menu>li>a>.sub-arrow {
 	padding-left: 6px!important;
 	width: auto!important;
@@ -926,6 +934,14 @@ button,
 	transform: scaleX(0);
 	transform-origin: center;
 	transition: transform .3s cubic-bezier(.22,.61,.36,1);
+}
+
+@media (max-width:1120px) {
+	.menu-principal nav.menu-computador ul.menu>li:not(.botao)>a::after {
+		left: 11px;
+		right: 11px;
+	}
+
 }
 
 .menu-principal nav.menu-computador ul.menu>li:not(.botao)>a:hover,
