@@ -37,7 +37,7 @@
 
 .linha-tempo-lista {
 	display: grid;
-	gap: 36px;
+	gap: 76px;
 	margin: 0;
 	padding: 0;
 	list-style: none;
@@ -132,7 +132,7 @@
 	}
 
 	.linha-tempo-lista {
-		gap: 24px;
+		gap: 48px;
 	}
 
 	.marco-cartao {
