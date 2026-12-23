@@ -25,6 +25,11 @@
 	flex-wrap: wrap;
 }
 
+/* Ao parar em um campo (envio com erro ou tecla Tab), deixa ele e o nome dele abaixo do menu fixo. */
+.f-form :is( input, select, textarea, button ) {
+	scroll-margin-top: 140px;
+}
+
 .f-form-fields-wrapper.f-labels-above .f-field-group>.f-select-wrapper,
 .f-form-fields-wrapper.f-labels-above .f-field-group>input,
 .f-form-fields-wrapper.f-labels-above .f-field-group>textarea {
