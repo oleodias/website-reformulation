@@ -6,3 +6,4 @@ Quem for recolocar o site no WordPress vai se guiar por esta lista. Registre tud
 |---|---|---|---|---|
 | 22/12/2026 | Todas | Site reescrito em HTML, CSS e JS, com o mesmo visual | todos | Não |
 | 22/12/2026 | Nenhuma (só organização) | Ferramenta que confere o site em 390, 820 e 1440 px | `ferramentas/conferir.mjs`, `CLAUDE.md` | Não |
+| 23/12/2026 | Home, Atuação, Produtos e notícias | Fim da rolagem lateral no celular e no tablet (faixa de certificações e links compridos nas notícias) | `css/blocos/comuns.css`, `css/blocos/noticia.css` | Não |

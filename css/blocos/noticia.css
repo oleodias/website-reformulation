@@ -45,6 +45,7 @@
 	color: var( --cor-verde-noite );
 	font-family: "Inter", Sans-serif;
 	font-weight: 400;
+	overflow-wrap: anywhere; /* links compridos quebram em mais de uma linha */
 }
 
 .conteudo .bloco.noticia-subtitulo .titulo {

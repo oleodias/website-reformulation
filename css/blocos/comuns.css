@@ -233,6 +233,7 @@ h1.entry-title {
 	--flex-wrap-mobile: wrap;
 	--justify-content: center;
 	--align-items: center;
+	overflow-x: clip; /* a margem vazia da lista passava da tela no tablet */
 }
 
 .conteudo .bloco.certificacoes-titulo .titulo {
